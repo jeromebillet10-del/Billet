@@ -18,12 +18,16 @@ export type Product = {
 
 export const backImage = lavenderBack;
 
+export function formatPrice(value: number): string {
+  return `${value.toFixed(2).replace(".", ",")} €`;
+}
+
 export const products: Product[] = [
   {
     id: "summit-sand",
     name: "Summit Sand",
     tagline: "Le classique minéral",
-    price: 49,
+    price: 24.99,
     image: beige,
     colorHex: "#ddc39d",
     accent: "#7c8a5c",
@@ -35,7 +39,7 @@ export const products: Product[] = [
     id: "alpine-sage",
     name: "Alpine Sage",
     tagline: "Fraîcheur de sous-bois",
-    price: 49,
+    price: 24.99,
     image: sage,
     colorHex: "#b9c19f",
     accent: "#5c6944",
@@ -47,7 +51,7 @@ export const products: Product[] = [
     id: "granite-grey",
     name: "Granite Grey",
     tagline: "Minéral, brut, technique",
-    price: 49,
+    price: 24.99,
     image: stone,
     colorHex: "#a79f8e",
     accent: "#201d17",
@@ -59,7 +63,7 @@ export const products: Product[] = [
     id: "dusk-lavender",
     name: "Dusk Lavender",
     tagline: "Lumière de fin de journée",
-    price: 52,
+    price: 24.99,
     image: lavender,
     colorHex: "#a79bd4",
     accent: "#b06e57",

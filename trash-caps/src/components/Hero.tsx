@@ -7,7 +7,7 @@ import {
   useTransform,
 } from "framer-motion";
 import Mountains from "./Mountains";
-import { products } from "../data/products";
+import { formatPrice, products } from "../data/products";
 
 const heroCap = products[3]; // Dusk Lavender — most visually striking for the hero
 
@@ -120,7 +120,7 @@ export default function Hero() {
               <path d="M5 12h14M13 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </a>
-          <span className="text-sm text-(--color-ink-soft)">À partir de 49€</span>
+          <span className="text-sm text-(--color-ink-soft)">À partir de {formatPrice(24.99)}</span>
         </motion.div>
       </motion.div>
 

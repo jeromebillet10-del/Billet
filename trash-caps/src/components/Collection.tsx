@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useTransform } from "framer-motion";
-import { products } from "../data/products";
+import { formatPrice, products } from "../data/products";
 import { useCart } from "../context/CartContext";
 
 export default function Collection() {
@@ -131,7 +131,7 @@ export default function Collection() {
                 </div>
 
                 <div className="flex items-center gap-6">
-                  <span className="font-display text-3xl">{product.price}€</span>
+                  <span className="font-display text-3xl">{formatPrice(product.price)}</span>
                   <button
                     onClick={handleAdd}
                     className="relative overflow-hidden inline-flex items-center gap-2 rounded-full bg-(--color-ink) text-(--color-cream-light) px-7 py-3.5 text-sm font-semibold tracking-wide uppercase hover:bg-(--color-sage-dark) transition-colors"

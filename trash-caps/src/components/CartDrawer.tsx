@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useCart } from "../context/CartContext";
+import { formatPrice } from "../data/products";
 
 export default function CartDrawer() {
   const { isOpen, close, lines, remove, total } = useCart();
@@ -58,7 +59,7 @@ export default function CartDrawer() {
                       <div className="flex-1">
                         <div className="font-semibold">{l.product.name}</div>
                         <div className="text-sm text-(--color-ink-soft)">
-                          Qté {l.qty} · {l.product.price}€
+                          Qté {l.qty} · {formatPrice(l.product.price)}
                         </div>
                       </div>
                       <button
@@ -76,7 +77,7 @@ export default function CartDrawer() {
             <div className="px-6 md:px-8 py-6 border-t border-(--color-ink)/10">
               <div className="flex items-center justify-between mb-4">
                 <span className="text-sm uppercase tracking-wide text-(--color-ink-soft)">Total</span>
-                <span className="font-display text-2xl">{total}€</span>
+                <span className="font-display text-2xl">{formatPrice(total)}</span>
               </div>
               <button
                 disabled={lines.length === 0}
