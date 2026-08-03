@@ -30,7 +30,11 @@ export default function Nav() {
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 h-18 flex items-center justify-between py-4">
+      <div
+        className={`max-w-7xl mx-auto px-6 md:px-10 h-18 flex items-center justify-between py-4 transition-colors duration-500 ${
+          scrolled ? "text-(--color-ink)" : "text-white"
+        }`}
+      >
         <a href="#top" className="font-display text-2xl tracking-tight italic">
           TR<span className="text-(--color-sage-dark)">A</span>SH
         </a>
@@ -40,7 +44,7 @@ export default function Nav() {
             <a
               key={l.href}
               href={l.href}
-              className="relative text-(--color-ink) hover:text-(--color-sage-dark) transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-(--color-sage-dark) hover:after:w-full after:transition-all"
+              className="relative hover:text-(--color-sage-dark) transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-(--color-sage-dark) hover:after:w-full after:transition-all"
             >
               {l.label}
             </a>
@@ -50,14 +54,22 @@ export default function Nav() {
         <div className="flex items-center gap-4">
           <a
             href="#collection"
-            className="hidden sm:inline-flex items-center rounded-full bg-(--color-ink) text-(--color-cream-light) px-5 py-2.5 text-sm font-semibold tracking-wide uppercase hover:bg-(--color-sage-dark) transition-colors"
+            className={`hidden sm:inline-flex items-center rounded-full px-5 py-2.5 text-sm font-semibold tracking-wide uppercase transition-colors ${
+              scrolled
+                ? "bg-(--color-ink) text-(--color-cream-light) hover:bg-(--color-sage-dark)"
+                : "bg-white text-(--color-ink) hover:bg-(--color-cream-light)"
+            }`}
           >
             Boutique
           </a>
           <button
             onClick={open}
             aria-label="Panier"
-            className="relative flex items-center justify-center w-11 h-11 rounded-full border border-(--color-ink)/20 hover:border-(--color-ink) transition-colors"
+            className={`relative flex items-center justify-center w-11 h-11 rounded-full border transition-colors ${
+              scrolled
+                ? "border-(--color-ink)/20 hover:border-(--color-ink)"
+                : "border-white/30 hover:border-white"
+            }`}
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
               <path d="M6 8h12l-1 12H7L6 8Z" strokeLinejoin="round" />
