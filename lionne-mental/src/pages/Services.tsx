@@ -9,7 +9,7 @@ export default function Services() {
       >
         ← Retour
       </Link>
-      <p className="font-display text-4xl tracking-[0.12em] text-royal sm:text-5xl">Bêta</p>
+      <p className="font-display text-4xl font-medium tracking-tight text-royal sm:text-5xl">Bêta</p>
     </div>
   )
 }

@@ -38,9 +38,9 @@ export default function FAQAccordion() {
               aria-expanded={isOpen}
               className="flex w-full items-center justify-between gap-6 py-5 text-left"
             >
-              <span className="font-display text-lg text-royal sm:text-xl">{faq.q}</span>
+              <span className="font-display text-lg font-medium text-royal sm:text-xl">{faq.q}</span>
               <span
-                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gold/50 text-gold-dark transition-transform duration-300 ${
+                className={`shrink-0 text-xl font-light text-gold-dark transition-transform duration-300 ${
                   isOpen ? 'rotate-45' : ''
                 }`}
               >

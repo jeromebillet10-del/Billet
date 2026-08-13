@@ -1,18 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Iowan Old Style", "Palatino Linotype", "Georgia", "Times New Roman", serif;
-  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica,
+    Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-  /* backgrounds — blanc cassé / ivoire */
-  --color-ivory: #fbf9f4;
-  --color-ivory-deep: #f4efe3;
+  /* backgrounds — blanc cassé / ivoire, à la Apple */
+  --color-ivory: #fbfbfd;
+  --color-ivory-deep: #f5f5f7;
   --color-white: #ffffff;
 
   /* texte — bleu roi */
   --color-royal: #142b6e;
-  --color-royal-soft: #33427a;
-  --color-royal-light: #5b6aa8;
+  --color-royal-soft: #4a5686;
+  --color-royal-light: #8891b8;
 
   /* cliquable — beige tirant vers le jaune doré */
   --color-gold: #c8973f;
@@ -21,28 +22,17 @@
   --color-gold-dark: #a67527;
   --color-beige: #e9ddc3;
 
-  --animate-fade-up: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-float: float 7s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-14px);
   }
 }
 
@@ -71,6 +61,7 @@ body {
 
 .font-display {
   font-family: var(--font-display);
+  letter-spacing: -0.02em;
 }
 
 /* thin custom scrollbar hidden for horizontal sliders */
@@ -80,24 +71,4 @@ body {
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
-}
-
-.gold-underline {
-  position: relative;
-  display: inline-block;
-}
-.gold-underline::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -0.2em;
-  height: 0.09em;
-  background: linear-gradient(90deg, var(--color-gold-dark), var(--color-gold-light));
-  border-radius: 2px;
-}
-
-.texture-dots {
-  background-image: radial-gradient(var(--color-royal) 0.6px, transparent 0.6px);
-  background-size: 18px 18px;
 }
