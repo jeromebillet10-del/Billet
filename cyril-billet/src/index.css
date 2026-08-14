@@ -5,15 +5,15 @@
   --font-serif: "Fraunces Variable", "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-sans: "Inter Variable", "Inter", -apple-system, "Segoe UI", sans-serif;
 
-  /* Color — ivory / deep desaturated green / warm sand / warm gray */
+  /* Color — ivory / deep desaturated blue / warm sand / warm gray */
   --color-ivory: #f9f6ef;
   --color-ivory-soft: #f2ede1;
   --color-ivory-deep: #ece5d4;
 
-  --color-forest: #2b3a31;
-  --color-forest-deep: #1c2820;
-  --color-forest-soft: #4a5c50;
-  --color-forest-mist: #dde3dc;
+  --color-forest: #2c4356;
+  --color-forest-deep: #16232f;
+  --color-forest-soft: #51697d;
+  --color-forest-mist: #dde4ea;
 
   --color-sand: #c9a97a;
   --color-sand-soft: #e4d3b6;
@@ -31,9 +31,9 @@
   --radius-lg: 18px;
 
   /* Shadow — extremely light */
-  --shadow-whisper: 0 1px 2px rgba(28, 40, 32, 0.04);
-  --shadow-soft: 0 10px 30px -12px rgba(28, 40, 32, 0.12);
-  --shadow-lifted: 0 20px 48px -16px rgba(28, 40, 32, 0.16);
+  --shadow-whisper: 0 1px 2px rgba(22, 35, 47, 0.04);
+  --shadow-soft: 0 10px 30px -12px rgba(22, 35, 47, 0.12);
+  --shadow-lifted: 0 20px 48px -16px rgba(22, 35, 47, 0.16);
 
   /* Motion */
   --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
